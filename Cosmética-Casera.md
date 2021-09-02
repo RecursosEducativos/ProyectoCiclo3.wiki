@@ -3,7 +3,7 @@ Bienvenidos al ProyectoCiclo3 Final Ciclo3 de MisiónTic2022.
 ***
 ![Cosmética casera.jpg](https://github.com/RecursosEducativos/ProyectoCiclo3/blob/master/fondoSprint1.jpg)
 
-**Tripulantes:**
+**Tripulantes Grupo 64:**
 * __Raúl Soto Villamizar__ -----Scrum Master
 * __Zoraida Zambrano__ -----Product owner
 * __Paula__ -----Development Team
