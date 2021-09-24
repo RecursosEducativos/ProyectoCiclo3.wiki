@@ -2,5 +2,6 @@
 
 Cronograma de reuniones recurrentes
 
-![Reuniones](![Cosmética casera.jpg](https://github.com/RecursosEducativos/ProyectoCiclo3/blob/master/reuniones.jpg))
+![Cosmética casera.jpg](https://github.com/RecursosEducativos/ProyectoCiclo3/blob/master/Reuniones.jpg)
+
 
