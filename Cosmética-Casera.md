@@ -25,7 +25,8 @@ Bienvenidos al ProyectoCiclo3 Final Ciclo3 de MisiónTic2022.
 
 **Sprint 5**    -_del 23 al 29 de septiembre_
 
-## Reuniones Grupo de Trabajo PAREZ
+##[Grabaciones de reuniones grupo PAREZ](https://drive.google.com/drive/folders/19IKa4q0zEoEicaFAM54JBuxC0ddmzTbm?usp=sharing)
+
 
 **Reunión 1**    -_del 25 de agosto al 1 de septiembre_
  
